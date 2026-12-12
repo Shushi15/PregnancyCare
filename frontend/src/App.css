@@ -1,0 +1,1620 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff5f8;
+  color: #333;
+}
+
+.app {
+  max-width: 750px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  color: #b34f7c;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  margin-bottom: 22px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.card h2 {
+  color: #b34f7c;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #c45d8b;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a94774;
+}
+
+.results h3 {
+  color: #b34f7c;
+  font-size: 26px;
+}
+
+.message {
+  color: #8d3d65;
+}
+
+.note {
+  background: #fff0f5;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.loading {
+  text-align: center;
+  margin-top: 100px;
+}
+
+/* Baby Development Section */
+
+.baby-info {
+  margin-top: 25px;
+  padding: 20px;
+  background: #fff0f5;
+  border-radius: 12px;
+}
+
+.baby-info h3 {
+  color: #b34f7c;
+  margin-top: 18px;
+}
+
+.baby-info p {
+  line-height: 1.7;
+}
+
+select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+  cursor: pointer;
+}
+
+/* Doctor Appointment Tracker */
+
+.appointment-item {
+  background: #fff0f5;
+  padding: 18px;
+  border-radius: 12px;
+  margin-top: 18px;
+}
+
+.appointment-item h3 {
+  color: #b34f7c;
+}
+
+.appointment-item p {
+  line-height: 1.6;
+}
+
+.appointment-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.appointment-buttons button {
+  flex: 1;
+}
+
+/* Main Navigation Header */
+
+/* Modern Navigation Header */
+
+.site-header {
+  text-align: center;
+  color: #b34f7c;
+  background: white;
+  padding: 22px 15px;
+  margin: 0 auto 30px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+.site-header h1 {
+  font-size: 34px;
+  margin: 5px 0;
+}
+
+.site-header p {
+  color: #8c6477;
+  margin: 8px 0;
+}
+
+.site-header nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.site-header nav a {
+  text-decoration: none;
+  color: #a94774;
+  background: #fff0f5;
+  padding: 11px 18px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.site-header nav a:hover {
+  background: #c45d8b;
+  color: white;
+}
+
+
+/* Home Dashboard Links */
+.home-links {
+  display: grid;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.home-links a {
+  display: block;
+  padding: 18px;
+  border-radius: 10px;
+  background: #fff0f5;
+  color: #a94774;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.home-links a:hover {
+  background: #f9dce8;
+}
+
+/* Home Page Design */
+
+.home-page {
+  max-width: 1000px;
+}
+
+/* Welcome Banner */
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: linear-gradient(135deg, #ffe0eb, #fff0f5);
+  padding: 40px;
+  border-radius: 20px;
+  margin-bottom: 35px;
+}
+
+.hero-label {
+  color: #a94774;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero-section h2 {
+  color: #963c68;
+  font-size: 30px;
+  line-height: 1.4;
+  max-width: 550px;
+}
+
+.hero-description {
+  color: #70485b;
+  line-height: 1.8;
+  max-width: 550px;
+}
+
+.hero-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 13px 22px;
+  background: #c45d8b;
+  color: white;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero-button:hover {
+  background: #a94774;
+}
+
+.hero-emoji {
+  font-size: 100px;
+}
+
+/* Dashboard Cards */
+.dashboard-section h2 {
+  color: #a94774;
+}
+
+.dashboard-description {
+  color: #777;
+  margin-bottom: 22px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 24px;
+  border-radius: 15px;
+  text-decoration: none;
+  color: #444;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.10);
+}
+
+.dashboard-icon {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.dashboard-card h3 {
+  color: #a94774;
+}
+
+.dashboard-card p {
+  line-height: 1.7;
+  color: #666;
+  min-height: 80px;
+}
+
+.dashboard-card span {
+  color: #b34f7c;
+  font-weight: bold;
+}
+
+/* Home Footer */
+.home-footer {
+  text-align: center;
+  margin-top: 35px;
+  padding: 25px;
+  background: #fff0f5;
+  border-radius: 15px;
+}
+
+.home-footer h3 {
+  color: #a94774;
+}
+
+.home-footer p {
+  color: #70485b;
+  line-height: 1.7;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 700px) {
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 25px;
+  }
+
+  .hero-section h2 {
+    font-size: 25px;
+  }
+
+  .hero-emoji {
+    font-size: 75px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-card p {
+    min-height: auto;
+  }
+}
+
+/* Pregnancy Tracker Design */
+
+.pregnancy-results {
+  text-align: center;
+}
+
+.pregnancy-results h2 {
+  margin-bottom: 25px;
+}
+
+.pregnancy-week-box {
+  background: linear-gradient(135deg, #ffe0eb, #fff0f5);
+  padding: 25px;
+  border-radius: 16px;
+  margin-bottom: 22px;
+}
+
+.pregnancy-week-box h3 {
+  font-size: 55px;
+  margin: 0;
+  color: #a94774;
+}
+
+.pregnancy-week-box p {
+  color: #8c4568;
+  font-size: 18px;
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.pregnancy-week-box span {
+  color: #8c6477;
+  font-size: 14px;
+}
+
+.pregnancy-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.pregnancy-detail {
+  background: #fff0f5;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.pregnancy-detail span {
+  font-size: 28px;
+}
+
+.pregnancy-detail h4 {
+  color: #a94774;
+  margin-bottom: 8px;
+}
+
+.pregnancy-detail p {
+  color: #70485b;
+  line-height: 1.5;
+}
+
+@media (max-width: 500px) {
+  .pregnancy-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Baby Development Page Design */
+
+.baby-info {
+  background: #fff0f5;
+  padding: 22px;
+  border-radius: 15px;
+  margin-top: 25px;
+}
+
+.baby-week-heading {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.baby-week-heading span {
+  font-size: 45px;
+}
+
+.baby-week-heading h3 {
+  color: #a94774;
+}
+
+.baby-size-card {
+  text-align: center;
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+}
+
+.baby-size-card p {
+  color: #a94774;
+  font-weight: bold;
+}
+
+.baby-size-card h3 {
+  color: #b34f7c;
+  font-size: 27px;
+  margin: 12px 0;
+}
+
+.baby-size-card span {
+  color: #8c6477;
+}
+
+.baby-development-details {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+}
+
+.baby-development-details h3 {
+  color: #a94774;
+}
+
+.baby-development-details p {
+  color: #555;
+  line-height: 1.8;
+}
+
+/* Doctor Appointment Page Design */
+
+.appointment-item {
+  background: linear-gradient(135deg, #fff0f5, #fff8fb);
+  padding: 22px;
+  border-radius: 14px;
+  margin-top: 20px;
+  border-left: 5px solid #c45d8b;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.appointment-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+}
+
+.appointment-item h3 {
+  color: #a94774;
+  margin-top: 0;
+  font-size: 21px;
+}
+
+.appointment-item p {
+  color: #555;
+  line-height: 1.7;
+}
+
+.appointment-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.appointment-buttons button {
+  flex: 1;
+  padding: 11px;
+  font-size: 14px;
+}
+
+.appointment-buttons button:first-child {
+  background: #c45d8b;
+}
+
+.appointment-buttons button:last-child {
+  background: #d77b91;
+}
+
+.appointment-buttons button:hover {
+  opacity: 0.85;
+}
+
+@media (max-width: 500px) {
+  .appointment-buttons {
+    flex-direction: column;
+  }
+}
+
+/* Global Responsive Improvements */
+
+@media (max-width: 768px) {
+  .app {
+    width: 100%;
+    margin: 15px auto;
+    padding: 15px;
+  }
+
+  .site-header h1 {
+    font-size: 28px;
+  }
+
+  .site-header nav {
+    gap: 8px;
+  }
+
+  .site-header nav a {
+    padding: 9px 13px;
+    font-size: 13px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  .hero-section {
+    padding: 25px 18px;
+  }
+}
+
+@media (max-width: 400px) {
+  .site-header nav {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .site-header nav a {
+    text-align: center;
+  }
+
+  .hero-section h2 {
+    font-size: 22px;
+  }
+
+  .pregnancy-week-box h3 {
+    font-size: 42px;
+  }
+}
+
+/* =================================
+   PREGNANCYCARE - GLOBAL DESIGN
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --blush: #f8e8ec;
+  --cream: #fff9f5;
+  --white: #ffffff;
+  --rose: #c4778e;
+  --dark-rose: #89566a;
+  --soft-rose: #f3dce3;
+  --beige: #e9d6d0;
+  --text: #51434a;
+  --muted: #907d84;
+  --border: #f0e1e5;
+  --shadow: 0 8px 28px rgba(137, 86, 106, 0.08);
+}
+
+/* Global reset */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+/* Headings */
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: var(--dark-rose);
+}
+
+p {
+  color: var(--muted);
+}
+
+/* Main navigation */
+
+.site-header {
+  background: rgba(255, 255, 255, 0.96);
+  text-align: center;
+  padding: 24px 20px;
+  margin: 0 0 35px;
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 4px 20px rgba(137, 86, 106, 0.04);
+}
+
+.site-header h1 {
+  font-size: 34px;
+  margin: 0;
+  color: var(--dark-rose);
+  letter-spacing: 0.5px;
+}
+
+.site-header p {
+  margin: 5px 0 18px;
+  font-size: 14px;
+}
+
+.site-header nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.site-header nav a {
+  color: var(--dark-rose);
+  background: var(--cream);
+  text-decoration: none;
+  padding: 10px 19px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+}
+
+.site-header nav a:hover {
+  color: white;
+  background: var(--rose);
+  transform: translateY(-2px);
+}
+
+/* Main page layout */
+
+.app {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto 50px;
+  padding: 20px 25px;
+}
+
+/* Common cards */
+
+.card {
+  background: var(--white);
+  padding: 30px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  margin-bottom: 25px;
+  box-shadow: var(--shadow);
+}
+
+.card h2 {
+  color: var(--dark-rose);
+  font-size: 26px;
+}
+
+/* Forms */
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin-top: 22px;
+}
+
+label {
+  color: var(--dark-rose);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  font-size: 15px;
+  background: #fffcfb;
+  color: var(--text);
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus {
+  border-color: var(--rose);
+  box-shadow: 0 0 0 3px rgba(196, 119, 142, 0.12);
+}
+
+/* Buttons */
+
+button {
+  padding: 13px 20px;
+  border: none;
+  border-radius: 12px;
+  background: var(--rose);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  background: var(--dark-rose);
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Messages */
+
+.message {
+  color: var(--dark-rose);
+  background: var(--blush);
+  padding: 12px 15px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.note {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  padding: 15px;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Loading */
+
+.loading {
+  text-align: center;
+  margin-top: 100px;
+  color: var(--dark-rose);
+}
+
+/* Mobile layout */
+
+@media (max-width: 650px) {
+  .site-header {
+    padding: 20px 12px;
+  }
+
+  .site-header h1 {
+    font-size: 28px;
+  }
+
+  .site-header nav {
+    gap: 8px;
+  }
+
+  .site-header nav a {
+    padding: 9px 13px;
+    font-size: 12px;
+  }
+
+  .app {
+    padding: 12px;
+  }
+
+  .card {
+    padding: 20px;
+    border-radius: 16px;
+  }
+}
+
+/* =================================
+   HOMEPAGE - PREMIUM BLUSH DESIGN
+================================= */
+
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  min-height: 390px;
+  padding: 55px;
+  margin-bottom: 55px;
+  background: linear-gradient(120deg, #f8e5eb, #fff3ed);
+  border: 1px solid #f0dce2;
+  border-radius: 28px;
+  box-shadow: 0 12px 35px rgba(137, 86, 106, 0.08);
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 570px;
+}
+
+.hero-label {
+  color: #b66d84;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero-section h2 {
+  margin: 18px 0;
+  color: #89566a;
+  font-size: clamp(34px, 5vw, 52px);
+  line-height: 1.2;
+}
+
+.hero-description {
+  max-width: 480px;
+  color: #806d75;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.hero-button {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 14px 25px;
+  background: #bd788e;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.25s ease;
+}
+
+.hero-button:hover {
+  background: #89566a;
+  transform: translateY(-3px);
+}
+
+.hero-caption {
+  margin-top: 20px;
+  font-size: 12px;
+}
+
+.hero-emoji {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 220px;
+  height: 220px;
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  font-size: 100px;
+}
+
+.hero-emoji span {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  color: #bd788e;
+  font-size: 38px;
+}
+
+.dashboard-section {
+  margin-bottom: 55px;
+}
+
+.dashboard-section > h2 {
+  margin: 8px 0;
+  font-size: 30px;
+}
+
+.dashboard-description {
+  margin-bottom: 28px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.dashboard-card {
+  display: block;
+  padding: 27px 23px;
+  background: white;
+  border: 1px solid #f0e1e5;
+  border-radius: 20px;
+  text-decoration: none;
+  box-shadow: 0 6px 22px rgba(137, 86, 106, 0.06);
+  transition: 0.25s ease;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 14px 30px rgba(137, 86, 106, 0.12);
+  border-color: #e5c1cd;
+}
+
+.dashboard-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  background: #f9e9ed;
+  border-radius: 17px;
+  font-size: 29px;
+}
+
+.dashboard-card h3 {
+  margin: 20px 0 10px;
+  font-size: 20px;
+}
+
+.dashboard-card p {
+  min-height: 75px;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.dashboard-card span {
+  display: inline-block;
+  margin-top: 12px;
+  color: #b66d84;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.home-footer {
+  padding: 30px;
+  text-align: center;
+  background: #f8e9ed;
+  border-radius: 20px;
+}
+
+.home-footer h3 {
+  font-size: 23px;
+}
+
+.home-footer p {
+  max-width: 600px;
+  margin: 10px auto 0;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Homepage mobile layout */
+
+@media (max-width: 750px) {
+  .hero-section {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 32px 25px;
+  }
+
+  .hero-emoji {
+    align-self: center;
+    width: 170px;
+    height: 170px;
+    font-size: 75px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-card p {
+    min-height: auto;
+  }
+}
+
+/* =================================
+   NUTRITION PAGE DESIGN
+================================= */
+
+.nutrition-hero {
+  text-align: center;
+  padding: 40px 30px;
+  background: linear-gradient(135deg, #f9e8ed, #fff5ef);
+}
+
+.nutrition-hero-icon {
+  display: block;
+  font-size: 55px;
+  margin-bottom: 12px;
+}
+
+.nutrition-hero h2 {
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.nutrition-hero > p:last-child {
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.9;
+}
+
+.nutrient-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.nutrient-card {
+  padding: 22px;
+  background: #fffaf9;
+  border: 1px solid #f0e1e5;
+  border-radius: 17px;
+  transition: 0.25s ease;
+}
+
+.nutrient-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(137, 86, 106, 0.09);
+}
+
+.nutrient-icon {
+  font-size: 34px;
+}
+
+.nutrient-card h3 {
+  margin: 12px 0 8px;
+  font-size: 19px;
+}
+
+.nutrient-card p {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.food-source {
+  margin-top: 15px;
+  padding-top: 12px;
+  border-top: 1px solid #f0e1e5;
+}
+
+.food-source strong {
+  color: #89566a;
+  font-size: 12px;
+}
+
+.nutrition-list {
+  padding-left: 22px;
+  color: #806d75;
+  line-height: 2.2;
+}
+
+.nutrition-note {
+  padding: 25px;
+  margin-bottom: 30px;
+  background: #f8e9ed;
+  border: 1px solid #f0dce2;
+  border-radius: 17px;
+}
+
+.nutrition-note h3 {
+  margin-top: 0;
+}
+
+.nutrition-note p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+@media (max-width: 750px) {
+  .nutrient-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nutrition-hero h2 {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nutrient-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* FOOD GUIDANCE PANELS */
+
+.food-guidance-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 25px;
+}
+
+.food-guidance-card {
+  padding: 25px;
+  background: white;
+  border: 1px solid #f0e1e5;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(137, 86, 106, 0.06);
+}
+
+.healthy-foods {
+  background: linear-gradient(145deg, #fff, #f4f8ef);
+}
+
+.avoid-foods {
+  background: linear-gradient(145deg, #fff, #fff3f0);
+}
+
+.food-guidance-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 22px;
+}
+
+.food-guidance-heading > span {
+  font-size: 35px;
+}
+
+.food-guidance-heading h2 {
+  font-size: 20px;
+  margin: 0;
+}
+
+.food-guidance-heading p {
+  font-size: 12px;
+  margin: 4px 0 0;
+}
+
+.food-tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 13px 0;
+  border-top: 1px solid rgba(137, 86, 106, 0.10);
+}
+
+.food-tip > span {
+  font-size: 23px;
+}
+
+.food-tip p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.food-tip strong {
+  color: #89566a;
+}
+
+@media (max-width: 700px) {
+  .food-guidance-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =================================
+   PREGNANCY TIPS PAGE DESIGN
+================================= */
+
+.tips-hero {
+  text-align: center;
+  padding: 40px 30px;
+  background: linear-gradient(135deg, #f9e8ed, #fff5ef);
+}
+
+.tips-hero-icon {
+  display: block;
+  font-size: 55px;
+  margin-bottom: 12px;
+}
+
+.tips-hero h2 {
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.tips-hero > p:last-child {
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 1.9;
+}
+
+.trimester-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.trimester-card {
+  padding: 23px;
+  background: #fffaf9;
+  border: 1px solid #f0e1e5;
+  border-radius: 18px;
+  transition: 0.25s ease;
+}
+
+.trimester-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(137, 86, 106, 0.09);
+}
+
+.tips-icon {
+  font-size: 35px;
+}
+
+.trimester-card h3 {
+  margin: 12px 0 5px;
+  font-size: 20px;
+}
+
+.trimester-period {
+  display: inline-block;
+  padding: 5px 12px;
+  background: #f8e8ec;
+  color: #89566a;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.trimester-card ul {
+  padding-left: 19px;
+  margin-top: 18px;
+  color: #806d75;
+}
+
+.trimester-card li {
+  margin-bottom: 12px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.self-care-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 17px;
+  margin-top: 20px;
+}
+
+.self-care-card {
+  padding: 22px;
+  background: #fff7f5;
+  border: 1px solid #f0e1e5;
+  border-radius: 16px;
+}
+
+.self-care-card span {
+  font-size: 30px;
+}
+
+.self-care-card h3 {
+  margin: 10px 0 6px;
+  font-size: 18px;
+}
+
+.self-care-card p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.warning-card {
+  padding: 27px;
+  margin-bottom: 25px;
+  background: #fff3ef;
+  border: 1px solid #f1d5cb;
+  border-radius: 18px;
+}
+
+.warning-card h2 {
+  color: #a85f59;
+  font-size: 23px;
+}
+
+.warning-card p {
+  color: #806d75;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.tips-note {
+  padding: 25px;
+  margin-bottom: 30px;
+  background: #f8e9ed;
+  border: 1px solid #f0dce2;
+  border-radius: 17px;
+}
+
+.tips-note h3 {
+  margin-top: 0;
+}
+
+.tips-note p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+@media (max-width: 750px) {
+  .trimester-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .self-care-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tips-hero h2 {
+    font-size: 26px;
+  }
+}
+/* DASHBOARD CARD IMAGES */
+
+.dashboard-image {
+  width: 100%;
+  height: 160px;
+  overflow: hidden;
+  border-radius: 16px;
+  margin-bottom: 18px;
+}
+
+.dashboard-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* LOGIN AND REGISTRATION PAGES */
+
+.auth-page {
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background: #fff7f5;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 430px;
+  background: white;
+  padding: 40px 35px;
+  border-radius: 24px;
+  box-shadow: 0 12px 35px rgba(137, 86, 106, 0.12);
+  text-align: center;
+}
+
+.auth-icon {
+  font-size: 45px;
+  margin-bottom: 12px;
+}
+
+.auth-card h1 {
+  color: #a65d78;
+  font-family: "Playfair Display", serif;
+  margin-bottom: 10px;
+}
+
+.auth-subtitle {
+  color: #8c777e;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 10px;
+}
+
+.auth-card label {
+  color: #765361;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #efd9e1;
+  border-radius: 10px;
+  outline: none;
+  background: #fffafb;
+  font-size: 14px;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+.auth-card input:focus {
+  border-color: #d58ba5;
+}
+
+.auth-button {
+  width: 100%;
+  padding: 14px;
+  background: #c77f99;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.auth-button:hover {
+  background: #ad6681;
+}
+
+.auth-switch {
+  margin-top: 25px;
+  color: #806c74;
+  font-size: 14px;
+}
+
+.auth-switch a {
+  color: #b86683;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.auth-footer {
+  margin-top: 25px;
+  color: #bd8b9d;
+  font-size: 12px;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 30px 22px;
+  }
+}
+
+/* USER PROFILE PAGE */
+
+.profile-page {
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background: #fff7f5;
+}
+
+.profile-card {
+  width: 100%;
+  max-width: 480px;
+  padding: 40px;
+  background: white;
+  border-radius: 24px;
+  text-align: center;
+  box-shadow: 0 12px 35px rgba(137, 86, 106, 0.12);
+}
+
+.profile-avatar {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #fce8ef;
+  font-size: 48px;
+}
+
+.profile-card h1 {
+  color: #a65d78;
+  font-family: "Playfair Display", serif;
+  margin-bottom: 8px;
+}
+
+.profile-subtitle {
+  color: #8c777e;
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.profile-details {
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.profile-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 15px;
+  margin-bottom: 12px;
+  background: #fff7f9;
+  border-radius: 12px;
+}
+
+.profile-detail span {
+  color: #a47b8a;
+  font-size: 13px;
+}
+
+.profile-detail strong {
+  color: #765361;
+  font-size: 15px;
+}
+
+.profile-button,
+.logout-button {
+  display: block;
+  padding: 13px;
+  margin-top: 12px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.profile-button {
+  background: #c77f99;
+  color: white;
+}
+
+.logout-button {
+  background: #fff0f3;
+  color: #ad6681;
+}
+
+.profile-button:hover {
+  background: #ad6681;
+}
+
+.logout-button:hover {
+  background: #fce0e8;
+}
+/* Smaller Hero Image */
+.hero-image {
+  max-width: 380px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 25px;
+}
